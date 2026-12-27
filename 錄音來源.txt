@@ -1,0 +1,62 @@
+台江潮戰　音效的錄音來源
+所有錄音都經過剪接、疊合、調整音高和大小。
+
+一、使用時要註明作者的錄音（CC BY）
+船鐘 “Icebreaker Kuna ship’s bell”，Work With Sounds，CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:WWS_IcebreakerKunashipsbell.ogg
+“Fireworks#1”，bmlake，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/bmlake/sounds/251617/
+“beach sea ocean waves crush breakwater 2.wav”，bulbastre，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/bulbastre/sounds/132157/
+“EQCloseLightningBolts20August2007.mp3”，csengeri，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/csengeri/sounds/39945/
+“Gentle Sea On Flat Beach.wav”，digifishmusic，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/digifishmusic/sounds/43760/
+“petit feu-little fire (2).wav”，Glaneur de sons，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/Glaneur%20de%20sons/sounds/104958/
+“Fireworks 2012 Holland 130101_01.flac”，klankbeeld，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/klankbeeld/sounds/172881/
+“Fire_Crackles(No Room).wav”，Krisboruff，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/Krisboruff/sounds/17742/
+“Sea tide Waves At Robin Hoods Bay 24/07/2013”，m.newlove，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/m.newlove/sounds/195497/
+“fireworks_2009_close.wav”，matucha，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/matucha/sounds/115545/
+“fireworks_2009_distant.wav”，matucha，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/matucha/sounds/115546/
+“fireworks_city-periphery_2013.wav”，matucha，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/matucha/sounds/172922/
+“Angelus Bell.aif”，Peaveycroquette，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/Peaveycroquette/sounds/78381/
+“Fireworks 2 16.wav”，ramagochi，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/ramagochi/sounds/119647/
+“RRMX SMALL FIRE.wav”，skyklan47，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/skyklan47/sounds/193473/
+“Water sea shore.mp3”，Slapbass，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/Slapbass/sounds/124662/
+“Wood Creak.wav”，TimPryor，CC BY 3.0（經 ESC-50 資料集取得）
+  https://freesound.org/people/TimPryor/sounds/188606/
+
+二、放棄著作權的錄音（CC0，不必註明，仍列出感謝）
+“Thunder.wav”，chrscrwfrd18（經 ESC-50 資料集取得）
+  https://freesound.org/people/chrscrwfrd18/sounds/156993/
+“Fireworks July 3, 2012”，daveincamas（經 ESC-50 資料集取得）
+  https://freesound.org/people/daveincamas/sounds/160563/
+“Fireworks July 4, 2012”，daveincamas（經 ESC-50 資料集取得）
+  https://freesound.org/people/daveincamas/sounds/160614/
+“Dock,Wood,Creak,Water,Laping.wav”，Filipe Chagas（經 ESC-50 資料集取得）
+  https://freesound.org/people/Filipe%20Chagas/sounds/91912/
+“Church Clock Strikes 12.wav”，JarredGibb（經 ESC-50 資料集取得）
+  https://freesound.org/people/JarredGibb/sounds/219044/
+“Fire_Loop.wav”，ReadeOnly（經 ESC-50 資料集取得）
+  https://freesound.org/people/ReadeOnly/sounds/186924/
+“Waves in sea.wav”，Ryding（經 ESC-50 資料集取得）
+  https://freesound.org/people/Ryding/sounds/125966/
+“Fireworks - explode and fizz.wav”，soundmary（經 ESC-50 資料集取得）
+  https://freesound.org/people/soundmary/sounds/117615/
+Versilian Community Sample Library（鑼、大鼓、繩鼓、鐵砧、迪吉里杜管）
+  https://github.com/sgossner/VCSL
+rubberduck 的 CC0 音效包：25 CC0 bang/firework、100 CC0 SFX、100 CC0 SFX #2、100 CC0 metal and wood、40 CC0 water/splash/slime、75 CC0 breaking/falling/hit、80 CC0 RPG
+  https://opengameart.org/users/rubberduck （經 https://github.com/robj1925/free-sfx-library 取得）
+
+授權條款：CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ ｜ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ｜ CC0 https://creativecommons.org/publicdomain/zero/1.0/
